@@ -91,7 +91,7 @@ The original version of Irrlicht does not support Chinese copy and paste, does n
 patch -p1 < irrlicht.patch
 ```
 
-You can also use the [modified version](https://github.com/mercury233/irrlicht) directly
+You can also use the [modified version](https://github.com/salix5/irrlicht) directly
 
 ## Generate project files and compile
 
