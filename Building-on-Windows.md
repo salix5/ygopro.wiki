@@ -83,15 +83,14 @@ cd ..
 
 * Copy all folders in the premake folder to the project folder, which contains the premake description files of each dependent library, which can be modified and improved by yourself
 
-### Patch Irrlicht
+### Irrlicht 1.8.5 (custom)
 
-The original version of Irrlicht does not support Chinese copy and paste, does not support input method, and needs to be patched. Enter the Irrlicht folder and run
+Irrlicht 1.8.5 has many problems, including but not limited to:
+- does not support Chinese copy and paste
+- does not support input method
+- dereference nullptr in `~SMaterialLayer()`
 
-```bash
-patch -p1 < irrlicht.patch
-```
-
-You can also use the [modified version](https://github.com/salix5/irrlicht) directly
+Please use the [modified version](https://github.com/salix5/irrlicht) 
 
 ## Generate project files and compile
 
