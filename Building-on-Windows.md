@@ -34,7 +34,7 @@ At present, there is no mature solution for the installation of dependency libra
 
   Only this version has been tested. It is not recommended to use the new version for the time being
 
-* [Irrlicht-1.8.5](https://downloads.sourceforge.net/irrlicht/irrlicht-1.8.5.zip)
+* [Irrlicht-1.8.5](https://github.com/salix5/irrlicht)
 
   Only this version has been tested and needs to be patched with Chinese support
 
@@ -86,11 +86,11 @@ cd ..
 ### Irrlicht 1.8.5 (custom)
 
 Irrlicht 1.8.5 has many problems, including but not limited to:
-- does not support Chinese copy and paste
+- does not support CJK characters copy and paste
 - does not support input method
 - dereference nullptr in `~SMaterialLayer()`
 
-Please use the [modified version](https://github.com/salix5/irrlicht) 
+Please use the modified version. 
 
 ## Generate project files and compile
 
