@@ -31,7 +31,7 @@ Currently, there is no well-established automated solution for installing depend
 
 * **[FreeType](https://sourceforge.net/projects/freetype/files/freetype2/)**
 
-* **[Irrlicht](https://github.com/mercury233/irrlicht)**
+* **[Irrlicht](https://github.com/salix5/irrlicht)**
   - This is a modified version of Irrlicht with added Chinese support and other features
   - If using the original Irrlicht, version 1.8 is not supported, you need to use the unreleased 1.9 version (trunk), and input methods and clipboard will not work
 
