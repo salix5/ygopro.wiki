@@ -112,7 +112,7 @@ Install premake5.exe and add it to the PATH environment variable, or place it di
 
 ```bash
 premake5 vs2022 --no-miniaudio-support-opus-vorbis
-# or vs2026 and other versions
+
 ```
 
 This will generate a Visual Studio solution file (YGOPro.sln) in the build folder.
